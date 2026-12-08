@@ -1,0 +1,19 @@
+{
+  "id": "seed-4",
+  "seed": 7904,
+  "worker": "chicken",
+  "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+  "arch": "x64",
+  "logicalCPUs": 12,
+  "metrics": {
+    "casesPerTask": 512,
+    "sonapse": {
+      "lastFrameCorrect": 433,
+      "majorityCorrect": 495
+    },
+    "supermix": {
+      "manhattanCorrectStall": 342,
+      "manhattanExact": 267
+    }
+  }
+}

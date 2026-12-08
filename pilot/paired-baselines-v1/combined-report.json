@@ -1,0 +1,165 @@
+{
+  "campaign": "paired-baselines-v1",
+  "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+  "totals": {
+    "casesPerTask": 4096,
+    "lastFrameCorrect": 3469,
+    "majorityCorrect": 3985,
+    "manhattanCorrectStall": 2747,
+    "manhattanExact": 2141
+  },
+  "receipts": [
+    {
+      "id": "seed-1",
+      "seed": 7901,
+      "worker": "surface",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "arm64",
+      "logicalCPUs": 8,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 440,
+          "majorityCorrect": 500
+        },
+        "supermix": {
+          "manhattanCorrectStall": 321,
+          "manhattanExact": 253
+        }
+      }
+    },
+    {
+      "id": "seed-2",
+      "seed": 7902,
+      "worker": "chicken",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "x64",
+      "logicalCPUs": 12,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 435,
+          "majorityCorrect": 501
+        },
+        "supermix": {
+          "manhattanCorrectStall": 339,
+          "manhattanExact": 267
+        }
+      }
+    },
+    {
+      "id": "seed-3",
+      "seed": 7903,
+      "worker": "surface",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "arm64",
+      "logicalCPUs": 8,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 434,
+          "majorityCorrect": 497
+        },
+        "supermix": {
+          "manhattanCorrectStall": 334,
+          "manhattanExact": 261
+        }
+      }
+    },
+    {
+      "id": "seed-4",
+      "seed": 7904,
+      "worker": "chicken",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "x64",
+      "logicalCPUs": 12,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 433,
+          "majorityCorrect": 495
+        },
+        "supermix": {
+          "manhattanCorrectStall": 342,
+          "manhattanExact": 267
+        }
+      }
+    },
+    {
+      "id": "seed-5",
+      "seed": 7905,
+      "worker": "surface",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "arm64",
+      "logicalCPUs": 8,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 424,
+          "majorityCorrect": 496
+        },
+        "supermix": {
+          "manhattanCorrectStall": 374,
+          "manhattanExact": 295
+        }
+      }
+    },
+    {
+      "id": "seed-6",
+      "seed": 7906,
+      "worker": "chicken",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "x64",
+      "logicalCPUs": 12,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 439,
+          "majorityCorrect": 500
+        },
+        "supermix": {
+          "manhattanCorrectStall": 330,
+          "manhattanExact": 250
+        }
+      }
+    },
+    {
+      "id": "seed-7",
+      "seed": 7907,
+      "worker": "surface",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "arm64",
+      "logicalCPUs": 8,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 435,
+          "majorityCorrect": 502
+        },
+        "supermix": {
+          "manhattanCorrectStall": 353,
+          "manhattanExact": 272
+        }
+      }
+    },
+    {
+      "id": "seed-8",
+      "seed": 7908,
+      "worker": "chicken",
+      "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+      "arch": "x64",
+      "logicalCPUs": 12,
+      "metrics": {
+        "casesPerTask": 512,
+        "sonapse": {
+          "lastFrameCorrect": 429,
+          "majorityCorrect": 494
+        },
+        "supermix": {
+          "manhattanCorrectStall": 354,
+          "manhattanExact": 276
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "seed-5",
+  "seed": 7905,
+  "worker": "surface",
+  "spec": "32f3446002077826a4971b6f3943114fc57aeac0835ebd0b14b1b0351f927f64",
+  "arch": "arm64",
+  "logicalCPUs": 8,
+  "metrics": {
+    "casesPerTask": 512,
+    "sonapse": {
+      "lastFrameCorrect": 424,
+      "majorityCorrect": 496
+    },
+    "supermix": {
+      "manhattanCorrectStall": 374,
+      "manhattanExact": 295
+    }
+  }
+}

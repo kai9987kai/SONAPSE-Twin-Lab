@@ -1,0 +1,7 @@
+/results/
+/received-from-chicken/
+/combined-report.json
+/node-path.txt
+/worker-role.txt
+/*.log
+*.tmp
